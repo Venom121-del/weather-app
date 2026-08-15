@@ -1,8 +1,10 @@
 # 🌤️ Weather App
 
-A responsive weather application built using HTML, CSS, JavaScript, and the OpenWeather API.
+A responsive weather application built with HTML, CSS, JavaScript, and the OpenWeather API.
 
-## 🚀 Features
+Search for any city and get current weather information with a clean glassmorphism-style interface.
+
+## ✨ Features
 
 - 🔍 Search weather by city
 - 🌡️ Current temperature
@@ -10,30 +12,54 @@ A responsive weather application built using HTML, CSS, JavaScript, and the Open
 - 🌧️ Precipitation
 - 💨 Wind speed
 - 🌤️ Dynamic weather icons
-- ⚠️ Invalid city error handling
+- ⚠️ Error handling for invalid cities
 - ⏳ Loading state
-- 📱 Responsive design
 - ⌨️ Search using the Enter key
+- 📱 Responsive design
+- 🎨 Animated glassmorphism UI
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies
 
 - HTML5
 - CSS3
 - JavaScript
 - OpenWeather API
 - Font Awesome
+- Git & GitHub
 
-## 📚 What I Learned
+## 📂 Project Structure
 
-- DOM manipulation
-- JavaScript events
-- `fetch()` API
-- Async/Await
-- Working with JSON data
-- API error handling
-- Responsive CSS
-- Git and GitHub
+```text
+weather-app/
+├── index.html
+├── style.css
+├── script.js
+├── .gitignore
+└── README.md
 
-## 👨‍💻 Author
+## 🚀 How to Run
+1.Clone the repository.
+2.Open the project folder.
+3.Add your own OpenWeather API key locally.
+4.Open index.html in your browser.
+
+🔐 API Key
+
+The API key is intentionally not included in this repository.
+
+Never publish your personal API key to GitHub.
+
+📚 What I Learned
+DOM manipulation
+JavaScript events
+Fetch API
+Async/Await
+Working with JSON
+API error handling
+Responsive CSS
+Git and GitHub
+
+👨‍💻 Author
 
 Vyankatesh
+
