@@ -1,0 +1,522 @@
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px;
+    }
+
+
+    .weather-card {
+        width: 100%;
+        max-width: 500px;
+
+        padding: 20px;
+
+        border-radius: 22px;
+    }
+
+
+    .weather-icon {
+        font-size: 65px;
+    }
+
+
+    .weather-info h1 {
+        font-size: 48px;
+    }
+
+
+    .weather-details {
+        margin-top: 20px;
+        padding-top: 18px;
+    }
+
+
+    .detail {
+        gap: 6px;
+        padding: 5px;
+    }
+
+
+    .detail-icon {
+        font-size: 17px;
+    }
+
+
+    .detail-content h3 {
+        font-size: 12px;
+    }
+
+
+    .detail-content p {
+        font-size: 9px;
+    }
+
+
+    .bg-icon {
+        font-size: 35px;
+    }
+}
+
+/* =========================
+   RESET
+========================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:  linear-gradient(
+        135deg,
+        #06152b,
+        #0b2d52,
+        #071b36
+    );
+
+    color: white;
+
+    overflow: hidden;
+}
+
+/* =========================
+   WEATHER CARD
+========================= */
+
+.weather-card {
+
+    position: relative;
+z-index: 2;
+    width: 500px;
+    padding: 25px;
+
+    border-radius: 25px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(225, 225, 225, 0.15);
+
+    backdrop-filter: blur(15px);
+
+     box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box {
+     display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 15px;
+
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+}
+
+.search-box > i {
+        font-size: 18px;
+    color: #8ecbff;
+}
+
+.search-box input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 15px;
+} 
+.search-box input::placeholder {
+    color: rgba(225,225, 255, 0.55);
+}
+
+.search-box button {
+    width: 38px;
+    height: 38px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(100, 190, 255, 0.2);
+
+    color: white;
+    cursor: pointer;
+
+    transform: 0.3s;
+}
+
+.search-box button:hover {
+    background: rgba(100, 190, 255, 0.4);
+
+    transform: scale(1.08);
+}
+
+/* =========================
+   WEATHER INFORMATION
+========================= */
+
+.weather-info {
+    text-align: center;
+     
+    margin-top: 25px;
+
+
+}
+
+.weather-icon {
+    font-size: 75px;
+    color: #b9e3ff;
+
+    margin-bottom: 5px;
+
+    text-shadow:  0 0 20px rgba(120, 200, 255, 0.5);
+}
+
+.weather-info h2 {
+    font-size: 18px;
+
+    font-weight: 500;
+
+    margin-bottom: 3px;
+}
+
+
+.weather-info h1 {
+    font-size: 55px;
+
+    font-weight: 500;
+
+    margin: 5px 0;
+}
+
+
+.weather-info p {
+    font-size: 16px;
+
+    color: rgba(255, 255, 255, 0.65);
+}
+
+
+/* =========================
+   WEATHER DETAILS
+========================= */
+
+/* =========================
+   WEATHER DETAILS
+========================= */
+
+.weather-details {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    align-items: center;
+
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+
+.detail {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 0;
+
+    padding: 5px 10px;
+}
+
+
+.detail + .detail {
+    border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+
+.detail-icon {
+    font-size: 20px;
+
+    color: #8ecbff;
+
+    flex-shrink: 0;
+}
+
+
+.detail-content {
+    min-width: 0;
+}
+
+
+.detail-content h3 {
+    margin: 0;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+
+.detail-content p {
+    margin-top: 3px;
+
+    font-size: 10px;
+
+    color: rgba(255, 255, 255, 0.55);
+
+    white-space: nowrap;
+}
+
+/* =========================
+   BACKGROUND WAVES
+========================= */
+
+.wave {
+    position: fixed;
+
+    width: 1200px;
+    height: 250px;
+
+    border: 1px solid rgba(80, 180, 255, 0.25);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+/* First Wave */
+
+.wave-1 {
+    left: -300px;
+    bottom: 30px;
+
+    transform: rotate(-12deg);
+
+    box-shadow:
+        0 0 15px rgba(50, 170, 255, 0.15);
+}
+
+
+/* Second Wave */
+
+.wave-2 {
+    right: -300px;
+    bottom: 100px;
+
+    transform: rotate(12deg);
+
+    box-shadow:
+        0 0 15px rgba(50, 170, 255, 0.15);
+}
+
+
+/* Third Wave */
+
+.wave-3 {
+    left: -200px;
+    bottom: 180px;
+
+    transform: rotate(-8deg);
+
+    opacity: 0.5;
+}
+
+.background-icons {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.bg-icon {
+    position: absolute;
+
+    color: rgba(120, 200, 255, 0.12);
+
+    font-size: 45px;
+
+    filter: blur(0.5px);
+}
+
+.cloud-1 {
+    top: 15%;
+    left: 12%;
+}
+
+.sun-1 {
+    top: 12%;
+    left: 15%;
+    font-size: 55px;
+}
+
+.rain-1 {
+    bottom: 20%;
+    left: 18%;
+}
+
+.snow-1 {
+    bottom: 15%;
+    right: 18%;
+}
+
+.wind-1 {
+    top: 45%;
+    left: 8%;
+}
+
+
+#errorMessage {
+    text-align: center;
+
+    margin-top: 15px;
+
+    font-size: 14px;
+
+    color: #ffb4b4;
+
+    display: none;
+}
+
+#loadingMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.65);
+    display: none;
+}
+
+#loadingMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.65);
+    display: none;
+}
+
+
+/* =========================
+   SMOOTH ANIMATIONS
+========================= */
+
+.weather-card {
+    animation: cardAppear 0.8s ease;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Weather icon animation */
+
+.weather-icon {
+    animation: floatIcon 3s ease-in-out infinite;
+}
+
+@keyframes floatIcon {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* Background icons */
+
+.bg-icon {
+    animation: backgroundFloat 6s ease-in-out infinite;
+}
+
+@keyframes backgroundFloat {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* Search button */
+
+.search-box button {
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease;
+}
+
+.search-box button:hover {
+    transform: scale(1.1);
+}
+
+
+/* Detail hover */
+
+.detail {
+    transition: transform 0.25s ease;
+}
+
+.detail:hover {
+    transform: translateY(-3px);
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+
+<div class="background-icons">
+
+    <i class="fa-solid fa-cloud bg-icon cloud-1"></i>
+    <i class="fa-solid fa-sun bg-icon sun-1"></i>
+    <i class="fa-solid fa-cloud-rain bg-icon rain-1"></i>
+    <i class="fa-solid fa-snowflake bg-icon snow-1"></i>
+    <i class="fa-solid fa-wind bg-icon wind-1"></i>
+
+</div>
+
+
+<div class="wave wave-1"></div>
+<div class="wave wave-2"></div>
+<div class="wave wave-3"></div>
+
+
+    <div class="weather-card">
+
+        <p id="errorMessage"></p>
+
+        <!-- search box-->
+        <div class="search-box">
+
+            <p id="loadingMessage">Loading weather...</p>
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <input type="text" id="cityInput" placeholder="Enter city name">
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+
+        </div>
+
+        <!-- Weather Information -->
+        <div class="weather-info">
+
+            <!--weather icon-->
+            <div class="weather-icon">
+                <i class="fa-solid fa-cloud-sun"></i>
+            </div>
+
+            <!--city name-->
+            <h1 id="city">--</h1>
+
+            <!--Tempreture-->
+            <h2 id="temperature">--</h2>
+
+            <!--weather condtion-->
+            <p id="condition">--</p>
+
+        </div>
+
+
+        <!-- Weather Details -->
+        <div class="weather-details">
+
+            <!-- Humidity -->
+            <div class="detail">
+
+                <i class="fa-solid fa-droplet detail-icon"></i>
+
+                <div class="detail-content">
+                    <h3 id="humidity">--%</h3>
+                    <p>Humidity</p>
+                </div>
+
+            </div>
+
+
+            <!-- Precipitation -->
+            <div class="detail">
+
+                <i class="fa-solid fa-cloud-rain detail-icon"></i>
+
+                <div class="detail-content">
+                    <h3 id="precipitation">--%</h3>
+                    <p>Precipitation</p>
+                </div>
+
+            </div>
+
+
+            <!-- Wind -->
+            <div class="detail">
+
+                <i class="fa-solid fa-wind detail-icon"></i>
+
+                <div class="detail-content">
+                    <h3 id="windSpeed">-- km/h</h3>
+                    <p>Wind</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
